@@ -1,5 +1,5 @@
-# Sprints
+## Sprints
 
-## Sprint 0
+### Sprint 0
  - Planejamento
  - Resultados
