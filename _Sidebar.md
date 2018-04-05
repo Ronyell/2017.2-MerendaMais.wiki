@@ -1,5 +1,5 @@
 ## Sprints
 
 ### Sprint 0
- - Planejamento
+ - [Planejamento](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)
  - Resultados
