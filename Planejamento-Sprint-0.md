@@ -1,4 +1,8 @@
-[Papéis](#papéis)
+- [Papéis](#papéis)
+- [Pareamento](#pareamento)
+- [Priorização](#prioriozação)
+- [Issues](#issues)
+
 
 
 ### Papéis
