@@ -16,14 +16,11 @@
 
 ### Pareamento
 
-|                   |                    |
-|-------------------------|-------------------------|
-| Ronyell Henrique dos santos       | Rudmar Rodrigues Campos Júnior    |
-| Vinicius da Silva Carvalho        | Thalisson Barreto de Melo Silva    |
-| Matheus de Oliveira Silva         |       Time    |
-| Thalisson Barreto de Melo Silva   |       Time    |
-| Rudmar Rodrigues Campos Júnior    |       Time    |
-| Gustavo Sabino                    |       Time    |
+|           Sprint 1        |
+|-------------------------|
+| [Ronyell Henrique dos santos](https://github.com/Ronyell)    e [Rudmar Rodrigues Campos Júnior](https://github.com/Rudmar)    |
+| [Vinicius da Silva Carvalho](https://github.com/vinisilvacar)     e [Thalisson Barreto de Melo Silva](https://github.com/ThalissonMelo)    |
+| [Matheus de Oliveira Silva](https://github.com/mfire30)      e [Gustavo Sabino](https://github.com/sabinogs) |
 
 ### Priorização
 
