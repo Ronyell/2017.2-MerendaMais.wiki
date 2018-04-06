@@ -1,4 +1,4 @@
-**Tema**: Refatoração - Adequação a tecnologia
+**Tema**: Refatoração - Adequação à tecnologia
 
 **Número da _Sprint_**: 0
 
@@ -14,13 +14,13 @@
 
 -------
 
-[Papéis](#1-papéis)
+[1. Papéis](#1-papéis)
 
-[Pareamento](#2-pareamento)
+[2. Pareamento](#2-pareamento)
 
-[Priorização](#3-prioriozação)
+[3. Priorização](#3-prioriozação)
 
-[Issues](#4-issues)
+[4. Issues](#4-issues)
 
 -------
 
@@ -44,6 +44,10 @@
 | [Matheus de Oliveira Silva](https://github.com/mfire30)      e [Gustavo Sabino](https://github.com/sabinogs) |
 
 ### 3. Priorização
+
+<p align="justify"> A priorização das issues selecionadas para essa sprint será feita com base no desconhecimento dos integrantes em relação à tecnologia utilizada. Portanto, essa sprint será utilizada para que o time tome conhecimento do projeto.</p>
+
+<p align="justify"> Assim sendo, a sprint trouxe issues de refatoração para adequação do time ao projeto, sem agregar muito valor ao projeto, na visão do cliente. Com isso, issues de teste, correção de validações e experiência de usuário foram alocadas para o time.</p>
 
 ### 4. Issues
 
