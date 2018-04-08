@@ -26,7 +26,7 @@
 
 ### 1. Papéis
 
-|          Membro         |         Papél           |
+|          Membro         |         Papel           |
 |-------------------------|-------------------------|
 | Ronyell Henrique dos santos       | Coach/Time    |
 | Vinicius da Silva Carvalho        |       Time    |
