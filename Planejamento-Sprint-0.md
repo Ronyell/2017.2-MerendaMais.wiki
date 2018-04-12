@@ -53,4 +53,15 @@
 
 [#117](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/167) - Eu, como desenvolvedor, desejo que o usuário possa escolher a localização de uma escola através do mapa para facilitar a busca de escolas na região.
 
-[#]
+[#166](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/166) - Eu, como desenvolvedor, desejo que as validações sejam mais amigáveis ao usuário para que o usuário tenha uma experiência mais confortável ao utilizar o sistema.
+
+[#165](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/165) - Eu, como conselheiro, desejo que ao voltar em um relatório, desmarcar uma opção e o botão concluir não for pressionado o relatório seja considerado não concluido para que reflita o real estado do relatório
+
+[#164](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/164) - Eu, como desenvolvedor, desejo componentizar elementos de visualização para poder reutilizar elementos com mesmas características diminuindo replicação de código.
+
+[#163](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/163) - Eu, como conselheiro, desejo ser informado que não existem objetos com as características pesquisadas para que fique mais evidente o resultado minhas ações no sistema
+
+[#162](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/162) - Eu, como desenvolvedor, desejo que o store seja resetado quando o usuário sair da aplicação para que não haja inconsistência nos dados.
+
+[#161](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/161) - Eu, como desenvolvedor, desejo que o usuário não possa iteragir com o sistema enquanto o carregamento de dados não esteja completo para que o sistema não apresente inconsistências.
+
