@@ -51,3 +51,6 @@
 
 ### 4. Issues
 
+[#117](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/167) - Eu, como desenvolvedor, desejo que o usuário possa escolher a localização de uma escola através do mapa para facilitar a busca de escolas na região.
+
+[#]
