@@ -8,6 +8,16 @@
 
 ## 1. Fechamento da Sprint
 
+| História | Status |
+|:--------:|:------:|
+|[#161](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/161)|Incompleto|
+|[#162](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/162)|Incompleto|
+|[#163](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/163)|Completo|
+|[#164](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/164)|Incompleto|
+|[#165](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/165)|Completo|
+|[#166](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/166)|Incompleto|
+|[#167](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/167)|Completo|
+
 ## 2. Retrospectiva
 
 ## 3. Análise do Coach
