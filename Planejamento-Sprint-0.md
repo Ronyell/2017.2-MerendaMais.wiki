@@ -14,28 +14,15 @@
 
 -------
 
-[1. Papéis](#1-papéis)
+[1. Pareamento](#1-pareamento)
 
-[2. Pareamento](#2-pareamento)
+[2. Priorização](#2-prioriozação)
 
-[3. Priorização](#3-prioriozação)
-
-[4. Issues](#4-issues)
+[3. Issues](#3-issues)
 
 -------
 
-### 1. Papéis
-
-|          Membro         |         Papel           |
-|-------------------------|-------------------------|
-| Ronyell Henrique dos santos       | Coach/Time    |
-| Vinicius da Silva Carvalho        |       Time    |
-| Matheus de Oliveira Silva         |       Time    |
-| Thalisson Barreto de Melo Silva   |       Time    |
-| Rudmar Rodrigues Campos Júnior    |       Time    |
-| Gustavo Sabino                    |       Time    |
-
-### 2. Pareamento
+### 1. Pareamento
 
 |           Sprint 1        |
 |-------------------------|
