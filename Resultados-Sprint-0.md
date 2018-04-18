@@ -8,7 +8,7 @@
 
 ## 1. Fechamento da Sprint
 
-| História | Status |
+| Issue | Status |
 |:--------:|:------:|
 |[#161](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/161)|Incompleto|
 |[#162](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/162)|Incompleto|
@@ -19,5 +19,6 @@
 |[#167](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/167)|Completo|
 
 ## 2. Retrospectiva
+<img src="https://raw.githubusercontent.com/wiki/Ronyell/2017.2-MerendaMais/Images/Sprint0/retrospectiva.png">
 
 ## 3. Análise do Coach
