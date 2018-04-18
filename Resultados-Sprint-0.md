@@ -22,3 +22,7 @@
 <img src="https://raw.githubusercontent.com/wiki/Ronyell/2017.2-MerendaMais/Images/Sprint0/retrospectiva.png">
 
 ## 3. Análise do Coach
+
+<p align="justify">Como a equipe não tinha conhecimento sobre o framework utilizado e sua arquitetura, o time encontrou dificuldade para concluir as issues delegadas. No entanto, algumas das issues foram entregues, como a issue de feedback ao usuário caso seja retornada uma lista vazia da Nuvem Cívica.</p>
+
+<p align="justify"> Sob o ponto de vista do Coach, foi verificado que a equipe se esforçou para entregar as issues mas não foi possível entregar todas por conta da falta de conhecimento da arquitetura flux, necessitando um estudo a parte de cada integrante, como a execução de cursos relacionados ao react/redux.</p>
