@@ -8,5 +8,6 @@
  - [Planejamento](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Planejamento-Sprint-1)
  - [Resultados]()
 
-### Sprint 2 - [Planejamento]()
+### Sprint 2 
+ - [Planejamento]()
  - [Resultados]()
