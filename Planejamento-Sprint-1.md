@@ -42,5 +42,5 @@
 
 [#161](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/161) - Eu, como desenvolvedor, desejo que o usuário não possa iteragir com o sistema enquanto o carregamento de dados não esteja completo para que o sistema não apresente inconsistências.
 
-[#172](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/172) - Eu, como desenvolvedor, desejo fazer um comenete generico de entrada de dados na aplicação para que não haja repetição de código.
+[#173](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/172) - Eu, como desenvolvedor, desejo fazer um comenete generico de entrada de dados na aplicação para que não haja repetição de código.
 
