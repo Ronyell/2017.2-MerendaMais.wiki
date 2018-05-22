@@ -6,7 +6,7 @@
 
 ### Sprint 1
  - [Planejamento](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Planejamento-Sprint-1)
- - [Resultados]()
+ - [Resultados](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Resultado-da-Sprint-01)
 
 ### Sprint 2
  - [Planejamento](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Planejamento-Sprint-2)
