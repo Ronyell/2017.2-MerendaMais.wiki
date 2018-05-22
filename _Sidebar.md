@@ -10,4 +10,4 @@
 
 ### Sprint 2
  - [Planejamento](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Planejamento-Sprint-2)
- - [Resultados]()
+ - [Resultados](https://github.com/Ronyell/2017.2-MerendaMais/wiki/Resultados-Sprint-2)
