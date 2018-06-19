@@ -1,8 +1,7 @@
-**Tema**: Refatoração e preparação para nova funcionalidade
+**Tema**: Criação do PDF
+**Número da _Sprint_**: 3
 
-**Número da _Sprint_**: 2
-
-**Data de Início**: 08/05/2018
+**Data de Início**: /05/2018
 
 **Data de Término**: 22/05/2018
 
