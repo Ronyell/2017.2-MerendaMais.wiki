@@ -8,8 +8,8 @@
 
 | Arquivo  | Responsável  | Método |
 |:--------:|:-------:|:-----------:|
-|/src/actions/counselorActions.js | Ronyell Henrique dos Santos | |
-|/src/actions/listActions.js | Ronyell Henrique dos Santos | |
+|/src/actions/counselorActions.js | Ronyell Henrique dos Santos | Extrair Método |
+|/src/actions/listActions.js | Ronyell Henrique dos Santos | Extrair Método |
 |/src/actions/schedulingVisitActions.js | Ronyell Henrique dos Santos | |
 |/src/actions/schedulingMeetingActions.js | Matheus de Oliveira Silva | |
 |/src/actions/applicationActions.js | Matheus de Oliveira Silva | |
