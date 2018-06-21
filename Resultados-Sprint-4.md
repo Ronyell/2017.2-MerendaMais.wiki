@@ -8,15 +8,14 @@
 
 | Arquivo  | Responsável  | Método |
 |:--------:|:-------:|:-----------:|
-|/src/actions/counselorActions.js | Ronyell Henrique dos Santos | Extrair Método |
-|/src/actions/listActions.js | Ronyell Henrique dos Santos | Extrair Método |
-|/src/actions/schedulingVisitActions.js | Ronyell Henrique dos Santos | |
-|/src/actions/schedulingMeetingActions.js | Matheus de Oliveira Silva | |
-|/src/actions/applicationActions.js | Matheus de Oliveira Silva | |
+|/src/actions/counselorActions.js | Ronyell Henrique dos Santos | Extração Método, Remoção de duplicação de código |
+|/src/actions/listActions.js | Ronyell Henrique dos Santos | Redução da Complexidade Ciclomática |
+|/src/actions/schedulingVisitActions.js | Ronyell Henrique dos Santos | Single Responsibility Principle |
+|/src/actions/schedulingMeetingActions.js | Matheus de Oliveira Silva | Single Responsibility Principle, Remoção de duplicação de código |
+|/src/actions/applicationActions.js | Matheus de Oliveira Silva | Variáveis Significativas |
 |/src/components/Menu.js | Thalisson Barreto de Melo Silva | |
-|/src/actions/reportResultActions.js | Ronyell Henrique dos Santos | |
 |/src/screens/SchedulingVisit.js | Thalisson Barreto de Melo Silva | |
-|/src/actions/ManageRegistersActions.js | Gustavo Sabino | |
-|/src/services/jsonUtils.js | Gustavo Sabino | |
+|/src/actions/ManageRegistersActions.js | Gustavo Sabino | Single Responsibility Principle, , Remoção de duplicação de código |
+|/src/services/jsonUtils.js | Gustavo Sabino | Single Responsibility Principle |
 
 ## 2. Análise do Coach
