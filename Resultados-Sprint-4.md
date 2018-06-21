@@ -19,4 +19,4 @@
 |/src/actions/ManageRegistersActions.js | Gustavo Sabino | |
 |/src/services/jsonUtils.js | Gustavo Sabino | |
 
-## 3. Análise do Coach
+## 2. Análise do Coach
