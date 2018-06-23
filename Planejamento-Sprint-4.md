@@ -20,4 +20,4 @@
 
 ### 2. Issues
 
-<p> Não existiram issues mas um documento no drive que era composto pelos arquivos a serem editados e qual dos istegrantes ficou responsável.</p>
+<p> Não existiram issues mas um documento no drive que era composto pelos arquivos a serem editados e qual dos integrantes ficou responsável.</p>
