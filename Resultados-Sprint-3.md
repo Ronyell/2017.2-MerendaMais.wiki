@@ -17,5 +17,3 @@
 
 ## 2. Retrospectiva
 <img src="https://i.imgur.com/6FqQLI9.png">
-
-## 3. Análise do Coach
