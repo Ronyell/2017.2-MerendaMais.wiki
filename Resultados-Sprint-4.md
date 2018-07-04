@@ -1,7 +1,5 @@
 [1. Fechamento da Sprint](#1-fechamento-da-sprint)
 
-[2. Retrospectiva](#2-retrospectiva)
-
 ------
 
 ## 1. Fechamento da Sprint
