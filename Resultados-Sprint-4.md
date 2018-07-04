@@ -17,5 +17,3 @@
 |/src/screens/SchedulingVisit.js | Thalisson Barreto de Melo Silva | |
 |/src/actions/ManageRegistersActions.js | Gustavo Sabino | Single Responsibility Principle, Remoção de duplicação de código |
 |/src/services/jsonUtils.js | Gustavo Sabino | Single Responsibility Principle |
-
-## 2. Análise do Coach
