@@ -11,7 +11,7 @@
 |/src/actions/schedulingVisitActions.js | Ronyell Henrique dos Santos | Single Responsibility Principle |
 |/src/actions/schedulingMeetingActions.js | Matheus de Oliveira Silva | Single Responsibility Principle, Remoção de duplicação de código |
 |/src/actions/applicationActions.js | Matheus de Oliveira Silva | Variáveis Significativas |
-|/src/components/Menu.js | Thalisson Barreto de Melo Silva | |
-|/src/screens/SchedulingVisit.js | Thalisson Barreto de Melo Silva | |
+|/src/components/Menu.js | Thalisson Barreto de Melo Silva | Extração Método, Remoção de duplicação de código |
+|/src/screens/SchedulingVisit.js | Thalisson Barreto de Melo Silva | Extração Método, Remoção de duplicação de código |
 |/src/actions/ManageRegistersActions.js | Gustavo Sabino | Single Responsibility Principle, Remoção de duplicação de código |
 |/src/services/jsonUtils.js | Gustavo Sabino | Single Responsibility Principle |
