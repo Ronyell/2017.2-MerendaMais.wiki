@@ -10,7 +10,6 @@
 
 | Issue | Status |
 |:--------:|:------:|
-|[#64](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178)|Incompleto|
 |[#70](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/70)|Incompleto|
 |[#166](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/166)|Incompleto|
 |[#178](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178)|Incompleta|
