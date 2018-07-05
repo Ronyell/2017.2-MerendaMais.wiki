@@ -27,3 +27,5 @@
 [#64](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178) - Eu como desenvolvedor desejo que o ambiente de desenvolvimento permita que eu utilize outros meios, além do smartphone para facilitar o desenvolvimento da aplicação.
 
 [#70](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/70) - Eu, como conselheiro, desejo obter um relatório dos checklists preenchidos para ter um documento formal da fiscalização realizada.
+
+[#178](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178) - Eu como desenvolvedor desejo Adaptar o deploy e integração contínua da aplicação
