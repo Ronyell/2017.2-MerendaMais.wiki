@@ -33,3 +33,5 @@ Com o término das adaptações do ambiente de desenvolvimento, tem-se a necessi
 [#70](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/70) - Eu, como conselheiro, desejo obter um relatório dos checklists preenchidos para ter um documento formal da fiscalização realizada.
 
 [#166](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/166) - Eu, como desenvolvedor, desejo que as validações sejam mais amigáveis ao usuário para que o usuário tenha uma experiência mais confortável ao utilizar o sistema
+
+[#178](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178) - Eu como desenvolvedor desejo Adaptar o deploy e integração contínua da aplicação
