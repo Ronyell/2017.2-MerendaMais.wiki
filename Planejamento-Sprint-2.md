@@ -35,3 +35,5 @@
 [#162](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/162) - Eu, como desenvolvedor, desejo que o store seja resetado quando o usuário sair da aplicação para que não haja inconsistência nos dados.
 
 [#175](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/175) - Eu como desenvolvedor desejo que o ambiente de desenvolvimento permita que eu utilize outros meios, além do smartphone para facilitar o desenvolvimento da aplicação.
+
+[#178](https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/178) - Eu como desenvolvedor desejo Adaptar o deploy e integração contínua da aplicação
